@@ -2,14 +2,14 @@
 
 Who can enter mainland China without a visa, for how long and until when: unilateral visa-free entry, mutual visa exemptions and 240-hour visa-free transit for 102 countries, as JSON and CSV. Maintained by [China Easy Mode](https://chinaeasymode.com), a travel guide for foreign visitors to China; the same data powers its [visa-free checker](https://chinaeasymode.com/visa/visa-free-entry/).
 
-**Verified:** 2 Dec 2026 · **Version:** 2026-12-01 · **License:** [CC BY 4.0](LICENSE-DATA) (data), [MIT](LICENSE) (code)
+**Verified:** 2 Dec 2026 · **Version:** 2026-12-02 · **License:** [CC BY 4.0](LICENSE-DATA) (data), [MIT](LICENSE) (code)
 
 ## At a glance
 
 - **50** countries: 30-day unilateral visa-free entry
 - **29** countries: mutual visa exemption
 - **57** countries: 240-hour (10-day) visa-free transit
-- **55** rows still need an official source for at least one policy (see `source_status`)
+- **6** rows still need an official source for at least one policy (see `source_status`)
 
 ## Download
 
@@ -45,105 +45,105 @@ const jp = countries.find((c) => c.iso2 === "JP");
 | Country | Visa-free entry | Until | 240h transit | Official source | Guide |
 |---|---|---|---|---|---|
 | Albania | 90 days (mutual) | no end date | yes | missing: mutual | [guide](https://chinaeasymode.com/visa-free/albania/) |
-| Andorra | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/andorra/) |
+| Andorra | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/andorra/) |
 | Antigua and Barbuda | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/antigua-and-barbuda/) |
-| Argentina | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/argentina/) |
+| Argentina | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/argentina/) |
 | Armenia | 90 days (mutual) | no end date | no | missing: mutual | [guide](https://chinaeasymode.com/visa-free/armenia/) |
-| Australia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/australia/) |
-| Austria | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/austria/) |
+| Australia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/australia/) |
+| Austria | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/austria/) |
 | Azerbaijan | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/azerbaijan/) |
 | Bahamas | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/bahamas/) |
-| Bahrain | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/bahrain/) |
+| Bahrain | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/bahrain/) |
 | Bangladesh | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/bangladesh/) |
 | Barbados | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/barbados/) |
 | Belarus | 30 days (mutual) | no end date | yes | yes | [guide](https://chinaeasymode.com/visa-free/belarus/) |
-| Belgium | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/belgium/) |
+| Belgium | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/belgium/) |
 | Bosnia and Herzegovina | 90 days (mutual) | no end date | yes | missing: mutual | [guide](https://chinaeasymode.com/visa-free/bosnia-and-herzegovina/) |
-| Brazil | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/brazil/) |
+| Brazil | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/brazil/) |
 | Brunei | 30 days (unilateral) | no end date given | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/brunei/) |
-| Bulgaria | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/bulgaria/) |
-| Canada | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/canada/) |
-| Chile | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/chile/) |
+| Bulgaria | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/bulgaria/) |
+| Canada | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/canada/) |
+| Chile | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/chile/) |
 | Colombia | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/colombia/) |
-| Croatia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/croatia/) |
-| Cyprus | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/cyprus/) |
+| Croatia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/croatia/) |
+| Cyprus | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/cyprus/) |
 | Czech Republic | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/czech-republic/) |
-| Denmark | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/denmark/) |
+| Denmark | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/denmark/) |
 | Dominica | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/dominica/) |
 | Ecuador | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/ecuador/) |
 | Egypt | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/egypt/) |
-| Estonia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/estonia/) |
+| Estonia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/estonia/) |
 | Fiji | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/fiji/) |
-| Finland | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/finland/) |
-| France | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/france/) |
+| Finland | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/finland/) |
+| France | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/france/) |
 | Georgia | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/georgia/) |
-| Germany | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/germany/) |
+| Germany | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/germany/) |
 | Ghana | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/ghana/) |
-| Greece | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/greece/) |
+| Greece | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/greece/) |
 | Grenada | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/grenada/) |
-| Hungary | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/hungary/) |
-| Iceland | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/iceland/) |
+| Hungary | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/hungary/) |
+| Iceland | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/iceland/) |
 | India | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/india/) |
 | Indonesia | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/indonesia/) |
-| Ireland | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/ireland/) |
+| Ireland | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/ireland/) |
 | Israel | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/israel/) |
-| Italy | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/italy/) |
-| Japan | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/japan/) |
+| Italy | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/italy/) |
+| Japan | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/japan/) |
 | Kazakhstan | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/kazakhstan/) |
 | Kenya | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/kenya/) |
-| Kuwait | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/kuwait/) |
+| Kuwait | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/kuwait/) |
 | Kyrgyzstan | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/kyrgyzstan/) |
-| Latvia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/latvia/) |
-| Liechtenstein | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/liechtenstein/) |
+| Latvia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/latvia/) |
+| Liechtenstein | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/liechtenstein/) |
 | Lithuania | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/lithuania/) |
-| Luxembourg | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/luxembourg/) |
+| Luxembourg | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/luxembourg/) |
 | Malaysia | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/malaysia/) |
 | Maldives | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/maldives/) |
-| Malta | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/malta/) |
+| Malta | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/malta/) |
 | Mauritius | 60 days (mutual) | no end date | no | missing: mutual | [guide](https://chinaeasymode.com/visa-free/mauritius/) |
 | Mexico | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/mexico/) |
-| Monaco | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/monaco/) |
-| Montenegro | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/montenegro/) |
+| Monaco | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/monaco/) |
+| Montenegro | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/montenegro/) |
 | Morocco | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/morocco/) |
 | Nepal | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/nepal/) |
-| Netherlands | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/netherlands/) |
-| New Zealand | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/new-zealand/) |
+| Netherlands | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/netherlands/) |
+| New Zealand | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/new-zealand/) |
 | Nigeria | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/nigeria/) |
-| North Macedonia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/north-macedonia/) |
-| Norway | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/norway/) |
-| Oman | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/oman/) |
+| North Macedonia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/north-macedonia/) |
+| Norway | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/norway/) |
+| Oman | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/oman/) |
 | Pakistan | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/pakistan/) |
-| Peru | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/peru/) |
+| Peru | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/peru/) |
 | Philippines | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/philippines/) |
-| Poland | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/poland/) |
-| Portugal | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/portugal/) |
+| Poland | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/poland/) |
+| Portugal | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/portugal/) |
 | Qatar | 30 days (mutual) | no end date | yes | yes | [guide](https://chinaeasymode.com/visa-free/qatar/) |
-| Romania | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/romania/) |
-| Russia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/russia/) |
+| Romania | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/romania/) |
+| Russia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/russia/) |
 | Samoa | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/samoa/) |
 | San Marino | 90 days (mutual) | no end date | no | missing: mutual | [guide](https://chinaeasymode.com/visa-free/san-marino/) |
-| Saudi Arabia | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/saudi-arabia/) |
+| Saudi Arabia | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/saudi-arabia/) |
 | Serbia | 30 days (mutual) | no end date | yes | yes | [guide](https://chinaeasymode.com/visa-free/serbia/) |
 | Seychelles | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/seychelles/) |
 | Singapore | 30 days (mutual) | no end date | yes | yes | [guide](https://chinaeasymode.com/visa-free/singapore/) |
-| Slovakia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/slovakia/) |
-| Slovenia | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/slovenia/) |
+| Slovakia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/slovakia/) |
+| Slovenia | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/slovenia/) |
 | Solomon Islands | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/solomon-islands/) |
 | South Africa | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/south-africa/) |
-| South Korea | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/south-korea/) |
-| Spain | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/spain/) |
+| South Korea | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/south-korea/) |
+| Spain | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/spain/) |
 | Sri Lanka | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/sri-lanka/) |
 | Suriname | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/suriname/) |
-| Sweden | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/sweden/) |
-| Switzerland | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/switzerland/) |
+| Sweden | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/sweden/) |
+| Switzerland | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/switzerland/) |
 | Thailand | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/thailand/) |
 | Tonga | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/tonga/) |
 | Turkey | visa required |  | no | n/a | [guide](https://chinaeasymode.com/visa-free/turkey/) |
 | Ukraine | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/ukraine/) |
 | United Arab Emirates | 30 days (mutual) | no end date | yes | yes | [guide](https://chinaeasymode.com/visa-free/united-arab-emirates/) |
-| United Kingdom | 30 days (unilateral) | 31 Dec 2028 | yes | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/united-kingdom/) |
+| United Kingdom | 30 days (unilateral) | 31 Dec 2028 | yes | yes | [guide](https://chinaeasymode.com/visa-free/united-kingdom/) |
 | United States | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/united-states/) |
-| Uruguay | 30 days (unilateral) | 31 Dec 2028 | no | missing: unilateral | [guide](https://chinaeasymode.com/visa-free/uruguay/) |
+| Uruguay | 30 days (unilateral) | 31 Dec 2028 | no | yes | [guide](https://chinaeasymode.com/visa-free/uruguay/) |
 | Uzbekistan | 30 days (mutual) | no end date | no | yes | [guide](https://chinaeasymode.com/visa-free/uzbekistan/) |
 | Vietnam | visa required |  | yes | yes | [guide](https://chinaeasymode.com/visa-free/vietnam/) |
 
@@ -181,6 +181,7 @@ Empty means "not applicable" or "not known"; nothing is filled in by guesswork.
 Official sources (each country is linked to a source only after the document itself was read and lists that country with the same terms):
 
 - [Visa-Free Transit Policies](https://en.nia.gov.cn/n147418/n147463/c183412/content.html) — National Immigration Administration of China, published 20 Aug 2026, checked 26 Oct 2026
+- [关于延长单方面免签政策的通知 (Notice on the Extension of the Unilateral Visa-Free Policy)](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html) — Ministry of Foreign Affairs of the People's Republic of China, Department of Consular Affairs, published 1 Dec 2026, checked 2 Dec 2026
 - [Notice on the Extension of the Unilateral Visa-Free Policy](https://losangeles.china-consulate.gov.cn/eng/visa/Notice/202511/t20251104_11746357.htm) — Consulate General of the People's Republic of China in Los Angeles, published 4 Nov 2025, checked 26 Oct 2026
 - [Notice Regarding the Implementation of Visa-Free Policies for Canada and the United Kingdom](https://english.shanghai.gov.cn/en-PolicyLibrary-EntryExit/20260818/8aa6aa1bc34b4228be0c87a14c75875f.html) — Ministry of Foreign Affairs of China (published by Shanghai Municipal People's Government), published 15 Feb 2026, checked 26 Oct 2026
 - [China extends visa-free policy for Russia to Dec 31, 2027](https://english.shanghai.gov.cn/en-VisaLatest/20260520/0b86f04686c84c4a8bdca4f77dbee1eb.html) — Ministry of Foreign Affairs spokesperson, as published by Shanghai Municipal People's Government, published 20 May 2026, checked 26 Oct 2026
@@ -189,7 +190,6 @@ Official sources (each country is linked to a source only after the document its
 Other references used by China Easy Mode (not counted as official):
 
 - https://www.china-briefing.com/news/china-visa-free-travel-policies-complete-guide/ — China Briefing (Dezan Shira & Associates)
-- https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
 
 Missing a source for your country? Open an issue with a link to an official notice (NIA, Ministry of Foreign Affairs or a Chinese embassy/consulate).
 

@@ -3,7 +3,7 @@
   "title": "China visa-free entry policies by country",
   "description": "Unilateral visa-free entry, mutual visa exemptions and 240-hour visa-free transit for travellers to mainland China, one record per country.",
   "homepage": "https://chinaeasymode.com/visa/visa-free-entry/",
-  "version": "2026-12-01",
+  "version": "2026-12-02",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -22,6 +22,10 @@
     {
       "title": "Visa-Free Transit Policies",
       "path": "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
+    },
+    {
+      "title": "关于延长单方面免签政策的通知 (Notice on the Extension of the Unilateral Visa-Free Policy)",
+      "path": "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html"
     },
     {
       "title": "Notice on the Extension of the Unilateral Visa-Free Policy",

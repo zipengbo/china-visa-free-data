@@ -1,5 +1,58 @@
 # Changelog
 
+## 2026-12-02 — synced from chinaeasymode@a27c148
+
+- Andorra: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Argentina: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Australia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Austria: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Bahrain: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Belgium: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Brazil: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Bulgaria: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Canada: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Chile: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Croatia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Cyprus: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Denmark: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Estonia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Finland: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- France: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Germany: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Greece: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Hungary: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Iceland: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Ireland: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Italy: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Japan: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Kuwait: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Latvia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Liechtenstein: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Luxembourg: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Malta: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Monaco: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Montenegro: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Netherlands: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- New Zealand: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- North Macedonia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Norway: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Oman: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Peru: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Poland: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Portugal: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Romania: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Russia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Saudi Arabia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Slovakia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Slovenia: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- South Korea: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Spain: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Sweden: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Switzerland: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- United Kingdom: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Uruguay: `unilateral_source` None → 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'; `source_status` 'missing_official_source' → 'official'; `missing_sources` 'unilateral' → None
+- Official source list updated.
+
 ## 2026-12-01 — synced from chinaeasymode@c1fa9f3
 
 - Andorra: `unilateral_until` '2026-12-31' → '2028-12-31'; `unilateral_source` 'https://losangeles.china-consulate.gov.cn/eng/visa/Notice/202511/t20251104_11746357.htm' → None; `source_status` 'official' → 'missing_official_source'; `missing_sources` None → 'unilateral'
