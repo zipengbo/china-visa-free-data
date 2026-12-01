@@ -1,7 +1,8 @@
 {
-  "lastVerified": "2026-10-18",
+  "lastVerified": "2026-12-02",
   "embassiesChecked": "2026-10-25",
   "sources": [
+    "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html",
     "https://en.nia.gov.cn/n147418/n147463/c183412/content.html",
     "https://www.china-briefing.com/news/china-visa-free-travel-policies-complete-guide/",
     "https://losangeles.china-consulate.gov.cn/eng/visa/Notice/202511/t20251104_11746357.htm"
@@ -23,7 +24,7 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       }
     },
     {
@@ -41,9 +42,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://ar.china-embassy.gov.cn/"
+      "embassy": "https://ar.china-embassy.gov.cn/",
+      "seoTitle": "Argentina Passport for China: What to Bring & 2027 Status (2026)",
+      "seoDescription": "Argentina passports get 30 days visa-free in China until 31 Dec 2026. See the border checklist, what we know about 2027 and how to check your trip."
     },
     {
       "name": "Armenia",
@@ -60,7 +63,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://au.china-embassy.gov.cn/eng/"
     },
@@ -70,9 +73,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://at.china-embassy.gov.cn/"
+      "embassy": "https://at.china-embassy.gov.cn/",
+      "seoTitle": "Do Austrians Need a Visa for China? No, 30 Days Free (2026)",
+      "seoDescription": "No. Austria passport holders get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring, the 2027 status and the transit rules."
     },
     {
       "name": "Azerbaijan",
@@ -98,7 +103,7 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://bh.china-embassy.gov.cn/eng/"
     },
@@ -106,7 +111,9 @@
       "name": "Bangladesh",
       "slug": "bangladesh",
       "transit240": false,
-      "embassy": "https://bd.china-embassy.gov.cn/eng/"
+      "embassy": "https://bd.china-embassy.gov.cn/eng/",
+      "seoTitle": "Do Bangladeshi Citizens Need a Visa for China? Yes, 2026",
+      "seoDescription": "Yes. Bangladesh passport holders need a visa for mainland China. See what to bring, how to apply and which official sources to check."
     },
     {
       "name": "Barbados",
@@ -124,7 +131,9 @@
       "mutual": {
         "days": 30
       },
-      "embassy": "https://by.china-embassy.gov.cn/"
+      "embassy": "https://by.china-embassy.gov.cn/",
+      "seoTitle": "Belarus Passport China Visa-Free: Border Checklist (2026)",
+      "seoDescription": "Belarus passports get 30 days per stay without a visa, no end date. See what to bring at the border and how to check your exact trip."
     },
     {
       "name": "Belgium",
@@ -132,9 +141,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://be.china-embassy.gov.cn/eng/"
+      "embassy": "https://be.china-embassy.gov.cn/eng/",
+      "seoTitle": "Belgium Passport for China: What to Bring and 2027 Status",
+      "seoDescription": "Belgium passports get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring at the border, the 2027 status and the 240-hour transit rules."
     },
     {
       "name": "Bosnia and Herzegovina",
@@ -151,7 +162,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://br.china-embassy.gov.cn/"
     },
@@ -171,9 +182,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://bg.china-embassy.gov.cn/"
+      "embassy": "https://bg.china-embassy.gov.cn/",
+      "seoTitle": "Does Bulgaria Need a Visa for China? No, 30 Days Free (2026)",
+      "seoDescription": "No: Bulgaria passports get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring, the 2027 status and the transit rules."
     },
     {
       "name": "Canada",
@@ -181,7 +194,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://ca.china-embassy.gov.cn/eng/"
     },
@@ -191,9 +204,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://cl.china-embassy.gov.cn/"
+      "embassy": "https://cl.china-embassy.gov.cn/",
+      "seoTitle": "Do Chileans Need a China Visa? 30 Days Visa-Free, 2026",
+      "seoDescription": "No visa needed: Chile passports get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring, the 2027 status and transit rules."
     },
     {
       "name": "Colombia",
@@ -207,11 +222,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://hr.china-embassy.gov.cn/eng/",
-      "seoTitle": "China Visa for Croatian Citizens: Visa-Free 30 Days in 2026",
-      "seoDescription": "No visa needed. Croatia passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit."
+      "seoTitle": "China Visa for Croatian Citizens: What to Carry at the Border (2026)",
+      "seoDescription": "Croatia passport holders can enter China visa-free for up to 30 days. See what to show at the border, common mistakes and the exact-trip check."
     },
     {
       "name": "Cyprus",
@@ -219,7 +234,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://cy.china-embassy.gov.cn/eng/"
     },
@@ -228,8 +243,8 @@
       "slug": "czech-republic",
       "transit240": true,
       "embassy": "https://cz.china-embassy.gov.cn/",
-      "seoTitle": "Can Czech Citizens Visit China Visa-Free in 2026? Transit Only",
-      "seoDescription": "No. Czech Republic passport holders still need a Chinese visa, except in transit. Check what the transit exception means before you book your trip."
+      "seoTitle": "Czech Citizens Visa-Free China 2026: What to Do Instead",
+      "seoDescription": "Czech passport holders still need a Chinese visa, except in transit. See how the 240-hour transit exception works and how to apply for a visa from Prague."
     },
     {
       "name": "Denmark",
@@ -237,9 +252,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://dk.china-embassy.gov.cn/eng/"
+      "embassy": "https://dk.china-embassy.gov.cn/eng/",
+      "seoTitle": "Do Danish Citizens Need a China Visa? 30 Days Free, 2026",
+      "seoDescription": "No visa needed: Danish passport holders get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring, the 2027 status and transit rules."
     },
     {
       "name": "Dominica",
@@ -263,7 +280,9 @@
       "name": "Egypt",
       "slug": "egypt",
       "transit240": false,
-      "embassy": "https://eg.china-embassy.gov.cn/eng/"
+      "embassy": "https://eg.china-embassy.gov.cn/eng/",
+      "seoTitle": "Egypt Passport Visa for China: How to Apply & What to Bring (2026)",
+      "seoDescription": "Egypt passport holders need a visa for mainland China. See what to bring to the border, how to apply from Egypt and the official sources to check."
     },
     {
       "name": "Estonia",
@@ -271,7 +290,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://ee.china-embassy.gov.cn/eng/"
     },
@@ -290,7 +309,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://fi.china-embassy.gov.cn/eng/"
     },
@@ -300,11 +319,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://fr.china-embassy.gov.cn/",
-      "seoTitle": "Can French Citizens Visit China Visa-Free in 2026? Yes, 30 Days",
-      "seoDescription": "Yes. French passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit. See the current rules."
+      "seoTitle": "French Passport to China: Visa-Free Rules & Border Checklist 2026",
+      "seoDescription": "French passport holders can enter mainland China visa-free for up to 30 days. See the exact rules, what to show at the border and common mistakes to avoid."
     },
     {
       "name": "Georgia",
@@ -313,7 +332,9 @@
       "mutual": {
         "days": 30
       },
-      "embassy": "https://ge.china-embassy.gov.cn/eng/"
+      "embassy": "https://ge.china-embassy.gov.cn/eng/",
+      "seoTitle": "Georgia Passport China Visa-Free: Entry Rules & Checklist (2026)",
+      "seoDescription": "Georgia passports get 30 days visa-free per stay, no end date. See the border checklist, transit rules and common mistakes Georgia travellers make."
     },
     {
       "name": "Germany",
@@ -321,9 +342,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://de.china-embassy.gov.cn/"
+      "embassy": "https://de.china-embassy.gov.cn/",
+      "seoTitle": "Is China Visa-Free for German Passports? 30 Days to 31 Dec 2026",
+      "seoDescription": "Yes. German passport holders can enter mainland China visa-free for 30 days until 31 Dec 2026. See what to bring, the 2027 status and the transit rules."
     },
     {
       "name": "Ghana",
@@ -337,7 +360,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://gr.china-embassy.gov.cn/"
     },
@@ -356,9 +379,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://hu.china-embassy.gov.cn/"
+      "embassy": "https://hu.china-embassy.gov.cn/",
+      "seoTitle": "Do Hungarian Passport Holders Need a China Visa? 2026 Rules",
+      "seoDescription": "No, not for 30 days. Hungarian passport holders enter mainland China visa-free until 31 Dec 2026. See what to bring, the 2027 status and transit rules."
     },
     {
       "name": "Iceland",
@@ -366,7 +391,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://is.china-embassy.gov.cn/eng/"
     },
@@ -374,15 +399,17 @@
       "name": "India",
       "slug": "india",
       "transit240": false,
-      "embassy": "https://in.china-embassy.gov.cn/eng/"
+      "embassy": "https://in.china-embassy.gov.cn/eng/",
+      "seoTitle": "China Visa for Indian Citizens: How to Apply & What to Bring (2026)",
+      "seoDescription": "India passport holders need a visa for mainland China. See how to apply from India, what to carry at the border and the official sources to check."
     },
     {
       "name": "Indonesia",
       "slug": "indonesia",
       "transit240": true,
       "embassy": "https://id.china-embassy.gov.cn/eng/",
-      "seoTitle": "Can Indonesians Go to China Without a Visa? 2026 Rules",
-      "seoDescription": "Check your passport status first: this page answers whether Indonesian citizens can enter China visa free in 2026, with the entry rules to confirm before you book."
+      "seoTitle": "Indonesia Visa Free to China? Entry Rules for 2026",
+      "seoDescription": "Indonesian passport holders: see whether you can enter China visa free in 2026 and which entry rules to confirm before you book your flights."
     },
     {
       "name": "Ireland",
@@ -390,19 +417,19 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://ie.china-embassy.gov.cn/eng/",
-      "seoTitle": "Do you need a visa to visit China from Ireland? 2026 answer",
-      "seoDescription": "No. Irish passport holders can enter mainland China visa-free for up to 30 days for tourism, business, visiting family or transit."
+      "seoTitle": "China Visa-Free for Irish Passports: Limits & Checks (2026)",
+      "seoDescription": "Irish passport holders can enter China visa-free for up to 30 days. See the exact limits, what to carry at the border and how to check your own trip."
     },
     {
       "name": "Israel",
       "slug": "israel",
       "transit240": false,
       "embassy": "https://il.china-embassy.gov.cn/eng/",
-      "seoTitle": "Can Israelis Travel to China? Yes, With a Visa (2026 Rules)",
-      "seoDescription": "Yes, but only with a visa. Israeli passports get no visa-free entry and no 240-hour transit. Here's how to apply at the Chinese embassy in Israel."
+      "seoTitle": "Can Israelis Travel to China? Visa Steps and Limits (2026)",
+      "seoDescription": "Israeli passports get no visa-free entry and no 240-hour transit. See the embassy application steps, what to carry at the border and common mistakes."
     },
     {
       "name": "Italy",
@@ -410,11 +437,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://it.china-embassy.gov.cn/",
-      "seoTitle": "Can Italy citizens visit China visa-free in 2026? Yes, 30 days",
-      "seoDescription": "Yes. Italy passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit. See the policy."
+      "seoTitle": "Italy to China Visa-Free 2026: Border Checklist & Rules",
+      "seoDescription": "Italy passport holders can enter mainland China visa-free for up to 30 days. See the border checklist, passport validity, arrival card and common mistakes."
     },
     {
       "name": "Japan",
@@ -422,11 +449,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://jp.china-embassy.gov.cn/",
-      "seoTitle": "Do Japanese Need a Visa for China? No, 30 Days Free (2026)",
-      "seoDescription": "No. Japan passport holders can enter mainland China visa-free for up to 30 days for tourism, business, visiting family or transit. See the current policy rules."
+      "seoTitle": "Do Japanese Need a Visa for China? Limits and Steps (2026)",
+      "seoDescription": "Japan passport holders can enter mainland China visa-free for up to 30 days. See the exact limits, what to carry at the border and how to check your trip."
     },
     {
       "name": "Kazakhstan",
@@ -436,8 +463,8 @@
         "days": 30
       },
       "embassy": "https://kz.china-embassy.gov.cn/",
-      "seoTitle": "Kazakhstan China Visa: Visa-Free for 30 Days in 2026",
-      "seoDescription": "Yes. Kazakhstan passport holders can enter mainland China visa-free for up to 30 days per stay. See what the mutual exemption agreement covers."
+      "seoTitle": "Kazakhstan China Visa: Entry Rules, Border Checks (2026)",
+      "seoDescription": "Kazakhstan passport holders can enter mainland China visa-free for up to 30 days per stay. See what to carry at the border and the mistakes to avoid."
     },
     {
       "name": "Kenya",
@@ -451,7 +478,7 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://kw.china-embassy.gov.cn/eng/"
     },
@@ -459,7 +486,9 @@
       "name": "Kyrgyzstan",
       "slug": "kyrgyzstan",
       "transit240": true,
-      "embassy": "https://kg.china-embassy.gov.cn/"
+      "embassy": "https://kg.china-embassy.gov.cn/",
+      "seoTitle": "Kyrgyzstan Passport to China: Visa Rules & Transit Limits (2026)",
+      "seoDescription": "Kyrgyzstan passports need a visa for China; visa-free is transit only. See the ports, stay limits and whether the 240-hour transit applies."
     },
     {
       "name": "Latvia",
@@ -467,9 +496,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://lv.china-embassy.gov.cn/eng/"
+      "embassy": "https://lv.china-embassy.gov.cn/eng/",
+      "seoTitle": "Do Latvians Need a Visa for China? Border Checklist (2026)",
+      "seoDescription": "Latvia passports get 30 days visa-free in China until 31 Dec 2026. See what to bring at the border, the arrival card and how 240-hour transit works."
     },
     {
       "name": "Liechtenstein",
@@ -477,13 +508,15 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       }
     },
     {
       "name": "Lithuania",
       "slug": "lithuania",
-      "transit240": true
+      "transit240": true,
+      "seoTitle": "Do Lithuanian Passport Holders Need a China Visa? (2026)",
+      "seoDescription": "Yes, to visit. Lithuania passports need a China visa, but transit to a third country is visa-free for 10 days. See the ports and rules here."
     },
     {
       "name": "Luxembourg",
@@ -491,7 +524,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://lu.china-embassy.gov.cn/eng/"
     },
@@ -519,7 +552,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://mt.china-embassy.gov.cn/eng/"
     },
@@ -544,7 +577,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       }
     },
     {
@@ -553,7 +586,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://me.china-embassy.gov.cn/"
     },
@@ -575,9 +608,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://nl.china-embassy.gov.cn/eng/"
+      "embassy": "https://nl.china-embassy.gov.cn/eng/",
+      "seoTitle": "Netherlands Passport China Visa-Free: 30 Days Until 31 Dec 2026",
+      "seoDescription": "Yes: Netherlands passports get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring, the transit rules and the 2027 status."
     },
     {
       "name": "New Zealand",
@@ -585,11 +620,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://nz.china-embassy.gov.cn/eng/",
-      "seoTitle": "China Visa for NZ Citizens 2026: Visa-Free for Up to 30 Days",
-      "seoDescription": "Yes. NZ passport holders can enter mainland China visa-free for up to 30 days for tourism, business, visiting family or transit."
+      "seoTitle": "China Visa for NZ Citizens 2026: Entry Steps and Border Checklist",
+      "seoDescription": "NZ passport holders can enter China visa-free for up to 30 days. See what to have ready at the border, the arrival card, and common mistakes to avoid."
     },
     {
       "name": "Nigeria",
@@ -603,7 +638,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://mk.china-embassy.gov.cn/eng/"
     },
@@ -613,11 +648,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://no.china-embassy.gov.cn/eng/",
-      "seoTitle": "Can Norway citizens visit China visa-free in 2026? Yes, 30 days",
-      "seoDescription": "Yes. Norway passport holders can enter mainland China visa-free for up to 30 days for tourism, business, visiting family or transit."
+      "seoTitle": "Norway to China Visa-Free in 2026: Border Checklist & Limits",
+      "seoDescription": "Norway passport holders can enter mainland China visa-free for up to 30 days. See what to carry at the border, the exact rules and common mistakes to avoid."
     },
     {
       "name": "Oman",
@@ -625,7 +660,7 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://om.china-embassy.gov.cn/eng/"
     },
@@ -633,7 +668,9 @@
       "name": "Pakistan",
       "slug": "pakistan",
       "transit240": false,
-      "embassy": "https://pk.china-embassy.gov.cn/eng/"
+      "embassy": "https://pk.china-embassy.gov.cn/eng/",
+      "seoTitle": "China Visa for Pakistani Citizens: How to Apply, Step by Step (2026)",
+      "seoDescription": "Yes, you need a visa. Follow the steps to apply from Pakistan, see what to bring to the border and check the official sources before you book."
     },
     {
       "name": "Peru",
@@ -641,19 +678,19 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://pe.china-embassy.gov.cn/",
-      "seoTitle": "Can Peru Citizens Visit China Visa-Free in 2026? Yes, 30 Days",
-      "seoDescription": "Yes. Peru passport holders can enter mainland China without a visa for up to 30 days for tourism, business, family visits or transit."
+      "seoTitle": "Peru Citizens Visa-Free to China in 2026: 2027 Outlook & Limits",
+      "seoDescription": "Peru passport holders can enter China visa-free for up to 30 days. See what the page says about 2027, what the rules cover and your exact trip dates."
     },
     {
       "name": "Philippines",
       "slug": "philippines",
       "transit240": false,
       "embassy": "https://ph.china-embassy.gov.cn/eng/",
-      "seoTitle": "Is China Visa Free for Filipinos in 2026? No, Visa Needed",
-      "seoDescription": "No. Filipinos are not visa-free for China: Philippines passport holders need a Chinese visa for this trip. See the full answer for Filipino travellers."
+      "seoTitle": "China Visa for Filipinos 2026: How to Apply and What to Bring",
+      "seoDescription": "Filipinos need a Chinese visa for most trips. See how to apply from the Philippines, what to show at the border and the common mistakes to avoid."
     },
     {
       "name": "Poland",
@@ -661,7 +698,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://pl.china-embassy.gov.cn/",
       "seoTitle": "Do Poland Passport Holders Need a China Visa? No, 30 Days (2026)",
@@ -673,7 +710,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://pt.china-embassy.gov.cn/"
     },
@@ -692,9 +729,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://ro.china-embassy.gov.cn/"
+      "embassy": "https://ro.china-embassy.gov.cn/",
+      "seoTitle": "Romania Passport China Visa-Free: 2027 Status & Border Checklist",
+      "seoDescription": "Romania passports get 30 days visa-free in China until 31 Dec 2026. See what happens in 2027, what to show at the border and the transit rules."
     },
     {
       "name": "Russia",
@@ -702,11 +741,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2027-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://ru.china-embassy.gov.cn/",
-      "seoTitle": "Do Russians Need a Visa for China? No, Visa-Free in 2026",
-      "seoDescription": "No visa needed. Russian passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit."
+      "seoTitle": "Do Russians Need a Visa for China? Stay Limits & Rules (2026)",
+      "seoDescription": "Russian passport holders can enter China visa-free for up to 30 days. See the rules at a glance, what to show at the border and the common mistakes to avoid."
     },
     {
       "name": "Samoa",
@@ -731,7 +770,7 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://sa.china-embassy.gov.cn/eng/"
     },
@@ -768,9 +807,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://sk.china-embassy.gov.cn/"
+      "embassy": "https://sk.china-embassy.gov.cn/",
+      "seoTitle": "Do Slovakia Passport Holders Need a China Visa? No, 30 Days (2026)",
+      "seoDescription": "No visa needed: Slovakia passports get 30 days visa-free in mainland China until 31 Dec 2026. See what to bring, the 2027 status and transit rules."
     },
     {
       "name": "Slovenia",
@@ -778,7 +819,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://si.china-embassy.gov.cn/eng/"
     },
@@ -795,7 +836,9 @@
       "name": "South Africa",
       "slug": "south-africa",
       "transit240": false,
-      "embassy": "https://za.china-embassy.gov.cn/eng/"
+      "embassy": "https://za.china-embassy.gov.cn/eng/",
+      "seoTitle": "China Visa-Free for South Africans? What to Apply For (2026)",
+      "seoDescription": "South Africa passport holders need a visa for mainland China. See what to bring, how to apply, where to submit in South Africa and the official sources."
     },
     {
       "name": "South Korea",
@@ -803,11 +846,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://kr.china-embassy.gov.cn/",
-      "seoTitle": "Do South Koreans Need a Visa for China? No, 30 Days Free 2026",
-      "seoDescription": "No. South Korea passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit."
+      "seoTitle": "Do Koreans Need a Visa for China? Rules and Limits (2026)",
+      "seoDescription": "South Korea passport holders can enter China visa-free for up to 30 days. See the border checklist, what trips qualify and the 240-hour transit rules."
     },
     {
       "name": "Spain",
@@ -815,11 +858,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://es.china-embassy.gov.cn/",
-      "seoTitle": "Can Spain citizens visit China visa-free in 2026? Yes, 30 days",
-      "seoDescription": "Yes. Spain passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit. Current rules inside."
+      "seoTitle": "Spain Passport to China Visa-Free 2026: Rules, Limits & Entry Steps",
+      "seoDescription": "Spain passport holders can enter mainland China visa-free for up to 30 days. See the rules at a glance, what to show at the border and how to check your trip."
     },
     {
       "name": "Sri Lanka",
@@ -842,9 +885,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
-      "embassy": "https://se.china-embassy.gov.cn/eng/"
+      "embassy": "https://se.china-embassy.gov.cn/eng/",
+      "seoTitle": "China Visa Free for Sweden: What to Bring and 2027 Status",
+      "seoDescription": "Sweden passports get 30 days visa-free in mainland China until 31 Dec 2026. See the border checklist, what happens in 2027 and the transit rules."
     },
     {
       "name": "Switzerland",
@@ -852,11 +897,11 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://ch.china-embassy.gov.cn/",
-      "seoTitle": "Can Swiss Citizens Visit China Visa-Free in 2026? Yes, 30 Days",
-      "seoDescription": "Yes. Swiss passport holders can enter mainland China visa-free for up to 30 days for tourism, business, family visits or transit. See current rules."
+      "seoTitle": "China Visa-Free for Swiss Citizens 2026: Limits and Border Checklist",
+      "seoDescription": "Swiss passport holders can enter China visa-free for up to 30 days. See what you need at the border, the exact-trip check and common mistakes to avoid."
     },
     {
       "name": "Thailand",
@@ -866,8 +911,8 @@
         "days": 30
       },
       "embassy": "https://th.china-embassy.gov.cn/eng/",
-      "seoTitle": "Can Thai passport holders go to China without a visa? (2026)",
-      "seoDescription": "Yes. Thai passport holders can enter mainland China visa-free for up to 30 days per stay under the mutual exemption. Here is what it covers."
+      "seoTitle": "Thai Passport to China: Visa-Free Rules and Limits (2026)",
+      "seoDescription": "Thai passport holders can enter mainland China visa-free under the mutual exemption. See the stay limit, end date, entry rules and what to carry at the border."
     },
     {
       "name": "Tonga",
@@ -882,15 +927,17 @@
       "name": "Turkey",
       "slug": "turkey",
       "transit240": false,
-      "embassy": "https://tr.china-embassy.gov.cn/eng/"
+      "embassy": "https://tr.china-embassy.gov.cn/eng/",
+      "seoTitle": "Do Turkey Citizens Need a Visa for China? Yes (2026)",
+      "seoDescription": "Yes, Turkey passport holders need a visa for mainland China. See what to bring, how to apply and which official sources to trust."
     },
     {
       "name": "Ukraine",
       "slug": "ukraine",
       "transit240": true,
       "embassy": "https://ua.china-embassy.gov.cn/eng/",
-      "seoTitle": "China Visa for Ukrainians 2026: Visa-Free Rules Explained",
-      "seoDescription": "Check if Ukrainian passport holders can enter China visa-free in 2026, and what to do if they can't. A tested guide from China Easy Mode."
+      "seoTitle": "Do Ukrainians Need a Visa for China? 2026 Rules Explained",
+      "seoDescription": "The 2026 rule for Ukrainian passport holders: whether you can enter China visa-free, and what to do if you can't. Tested by China Easy Mode."
     },
     {
       "name": "United Arab Emirates",
@@ -907,7 +954,7 @@
       "transit240": true,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://gb.china-embassy.gov.cn/eng/"
     },
@@ -915,7 +962,9 @@
       "name": "United States",
       "slug": "united-states",
       "transit240": true,
-      "embassy": "https://us.china-embassy.gov.cn/eng/"
+      "embassy": "https://us.china-embassy.gov.cn/eng/",
+      "seoTitle": "Can US Citizens Go to China Visa-Free? Only in Transit, 2026",
+      "seoDescription": "No, US passport holders need a visa to visit China. The only visa-free route is 10 days in transit when flying on to a third country. Ports and rules."
     },
     {
       "name": "Uruguay",
@@ -923,7 +972,7 @@
       "transit240": false,
       "unilateral": {
         "days": 30,
-        "until": "2026-12-31"
+        "until": "2028-12-31"
       },
       "embassy": "https://uy.china-embassy.gov.cn/"
     },
@@ -940,7 +989,9 @@
       "name": "Vietnam",
       "slug": "vietnam",
       "transit240": true,
-      "embassy": "https://vn.china-embassy.gov.cn/eng/"
+      "embassy": "https://vn.china-embassy.gov.cn/eng/",
+      "seoTitle": "Do Vietnam Passport Holders Need a China Visa? 2026 Rules",
+      "seoDescription": "Yes, Vietnam passports need a visa to visit China. The only exception is transit: 10 days visa-free when flying on to a third country."
     }
   ]
 }
